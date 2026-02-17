@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>한지: 한국의 전통 종이</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;500;900&family=Pyidaungsu:wght@700&display=swap');
+
+        :root {
+            --neon-blue: #00d2ff;
+            --neon-purple: #9d50bb;
+            --bg-dark: #050505;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: #ffffff;
+            margin: 0;
+            padding: 40px 20px;
+            font-family: 'Noto Sans KR', sans-serif;
+            display: flex;
+            justify-content: center;
+        }
+
+        /* ပင်မဘောင် မီးလင်း Effect */
+        .container {
+            max-width: 800px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(15px);
+            border-radius: 30px;
+            padding: 40px;
+            position: relative;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 0 20px rgba(0, 210, 255, 0.1);
+            animation: borderGlow 4s infinite alternate;
+        }
+
+        @keyframes borderGlow {
+            0% { box-shadow: 0 0 15px rgba(0, 210, 255, 0.2); border-color: rgba(0, 210, 255, 0.3); }
+            100% { box-shadow: 0 0 40px rgba(157, 80, 187, 0.4); border-color: rgba(157, 80, 187, 0.5); }
+        }
+
+        /* ခေါင်းစဉ် */
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .header h1 {
+            font-size: clamp(24px, 5vw, 42px);
+            font-weight: 900;
+            background: linear-gradient(90deg, var(--neon-blue), var(--neon-purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 0;
+            letter-spacing: -1px;
+        }
+
+        /* စာပိုဒ် Section */
+        .content-section {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 30px;
+            border-radius: 20px;
+            line-height: 1.9;
+            margin-bottom: 40px;
+            border-left: 5px solid var(--neon-blue);
+        }
+
+        .kr-para { font-size: 19px; color: #e0e0e0; margin-bottom: 25px; font-weight: 500; }
+        .mm-para { font-family: 'Pyidaungsu'; font-size: 17px; color: #b0b0b0; border-top: 1px solid #333; padding-top: 20px; }
+
+        /* Vocabulary Section */
+        .vocab-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 15px;
+        }
+
+        .vocab-item {
+            background: rgba(255, 255, 255, 0.02);
+            padding: 15px 20px;
+            border-radius: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border: 1px solid #222;
+            transition: 0.3s;
+        }
+
+        .vocab-item:hover {
+            background: rgba(0, 210, 255, 0.1);
+            transform: scale(1.02);
+            border-color: var(--neon-blue);
+        }
+
+        .kr-word { color: var(--neon-blue); font-weight: 900; font-size: 17px; }
+        .mm-word { font-family: 'Pyidaungsu'; color: #ccc; font-size: 15px; text-align: right; }
+
+        .section-label {
+            display: inline-block;
+            padding: 5px 15px;
+            background: var(--neon-purple);
+            border-radius: 50px;
+            font-size: 12px;
+            font-weight: 900;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            opacity: 0.4;
+            font-size: 12px;
+            letter-spacing: 5px;
+            font-weight: 900;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>한지: 한국의 전통 종이</h1>
+        <div style="font-family:'Pyidaungsu'; color: #888; margin-top: 10px;">ကိုရီးယားရိုးရာစက္ကူ (ဟန်ဂျီ)</div>
+    </div>
+
+    <div class="section-label">Read Passage</div>
+    <div class="content-section">
+        <div class="kr-para">
+            한지는 닥나무 껍질로 만든 한국의 전통 종이로 '닥종이'라고도 불립니다. 정확한 시작 시기는 알 수 없으나 삼국시대에 중국의 제지 기술을 받아들여 발전시킨 것으로 보입니다. 한지는 일반 종이보다 매우 튼튼하고 수명이 길어 책, 그림, 창문, 공예품 등 다양한 곳에 사용됩니다. 물에 젖어도 쉽게 찢어지지 않고 통풍이 잘 되어 오래 보관할 수 있다는 장점이 있습니다. 과거에는 돈이나 문서, 부채를 만들 때도 쓰였으며 포장지로도 활용되었습니다. 서양식 종이인 '양지'와 비교하면 한지는 훨씬 질기고 내구성이 강합니다. 현대에는 대량 생산 종이가 많아지면서 위기를 맞기도 했지만, 현재는 무형문화재로 지정되어 장인들에 의해 그 전통이 소중하게 이어지고 있습니다.
+        </div>
+        <div class="mm-para">
+            ဟန်ဂျီ သည် 닥나무 ၏ အခေါက်ဖြင့် ပြုလုပ်ထားသော ကိုရီးယား၏ ရိုးရာစက္ကူဖြစ်ပြီး '닥종이' ဟုလည်း ခေါ်ဆိုကြသည်။ သူ့ကို စတင်အသုံးပြုခဲ့သည့် အချိန်အတိအကျကို မသိရသော်လည်း သုံးပြည်ထောင်ခေတ် တွင် တရုတ်ပြည်မှ စက္ကူပြုလုပ်သည့် နည်းပညာကို လက်ခံရယူကာ တိုးတက်အောင် ပြုလုပ်ခဲ့ကြသည်ဟု ယူဆရသည်။ ဟန်ဂျီသည် ရိုးရိုးစက္ကူထက် ပိုမိုခိုင်ခံ့ပြီး သက်တမ်းကြာရှည်သဖြင့် စာအုပ်၊ ပန်းချီ၊ ပြတင်းပေါက်နှင့် လက်မှုပစ္စည်းများ စသည်ဖြင့် နေရာအနှံ့အပြားတွင် အသုံးပြုကြသည်။ ရေစိုလျှင်ပင် အလွယ်တကူ မစုတ်ပြဲဘဲ လေဝင်လေထွက် ကောင်းမွန်သောကြောင့် ကြာရှည်ထိန်းသိမ်းထားနိုင်သည့် အားသာချက်ရှိသည်။ ရှေးယခင်က ငွေစက္ကူ၊ စာရွက်စာတမ်းနှင့် ယပ်တောင်များ ပြုလုပ်ရာတွင်လည်းကောင်း၊ ထုတ်ပိုးစက္ကူအဖြစ်လည်းကောင်း အသုံးပြုခဲ့ကြသည်။ အနောက်တိုင်းစက္ကူ နှင့် နှိုင်းယှဉ်ပါက ဟန်ဂျီသည် ပိုမိုခိုင်မာပြီး ကြံ့ခိုင်မှုအား ပိုကောင်းသည်။ ခေတ်သစ်ကာလတွင် အမြောက်အမြား ထုတ်လုပ်သော စက္ကူများကြောင့် အခက်အခဲရှိခဲ့သော်လည်း ယခုအခါတွင် ဒြပ်မဲ့ယဉ်ကျေးမှုအမွေအနှစ် အဖြစ် သတ်မှတ်ထားကာ လက်မှုပညာရှင်များက ၎င်း၏ရိုးရာကို တန်ဖိုးရှိစွာ ဆက်လက်ထိန်းသိမ်းလျက် ရှိသည်။
+        </div>
+    </div>
+
+    <div class="section-label">Vocabulary List</div>
+    <div class="vocab-grid">
+        <div class="vocab-item"><span class="kr-word">한지</span><span class="mm-word">ကိုရီးယားရိုးရာစက္ကူ</span></div>
+        <div class="vocab-item"><span class="kr-word">전통 종이</span><span class="mm-word">ရိုးရာစက္ကူ</span></div>
+        <div class="vocab-item"><span class="kr-word">닥나무</span><span class="mm-word">ဒက်သစ်ပင်</span></div>
+        <div class="vocab-item"><span class="kr-word">껍질</span><span class="mm-word">အခေါက် ၊အခွံ</span></div>
+        <div class="vocab-item"><span class="kr-word">시작 시기</span><span class="mm-word">စတင်သည့်ကာလ</span></div>
+        <div class="vocab-item"><span class="kr-word">삼국시대</span><span class="mm-word">သုံးပြည်ထောင်ခေတ်</span></div>
+        <div class="vocab-item"><span class="kr-word">제지 기술</span><span class="mm-word">စက္ကူပြုလုပ်သည့်နည်းပညာ</span></div>
+        <div class="vocab-item"><span class="kr-word">발전시키다</span><span class="mm-word">ဖွံ့ဖြိုးတိုးတက်စေသည်</span></div>
+        <div class="vocab-item"><span class="kr-word">튼튼하다</span><span class="mm-word">ခိုင်ခံ့သည်</span></div>
+        <div class="vocab-item"><span class="kr-word">수명이 길다</span><span class="mm-word">သက်တမ်းရှည်သည်</span></div>
+        <div class="vocab-item"><span class="kr-word">공예품</span><span class="mm-word">လက်မှုပစ္စည်း</span></div>
+        <div class="vocab-item"><span class="kr-word">찢어지다</span><span class="mm-word">စုတ်ပြဲသည်</span></div>
+        <div class="vocab-item"><span class="kr-word">통풍</span><span class="mm-word">လေဝင်လေထွက်</span></div>
+        <div class="vocab-item"><span class="kr-word">보관하다</span><span class="mm-word">သိမ်းဆည်းသည်</span></div>
+        <div class="vocab-item"><span class="kr-word">문서</span><span class="mm-word">စာရွက်စာတမ်း</span></div>
+        <div class="vocab-item"><span class="kr-word">부채</span><span class="mm-word">ယပ်တောင်</span></div>
+        <div class="vocab-item"><span class="kr-word">포장지</span><span class="mm-word">ထုတ်ပိုးစက္ကူ</span></div>
+        <div class="vocab-item"><span class="kr-word">내구성</span><span class="mm-word">ကြံ့ခိုင်မှု / ခံနိုင်ရည်</span></div>
+        <div class="vocab-item"><span class="kr-word">대량 생산</span><span class="mm-word">အမြောက်အမြားထုတ်လုပ်ခြင်း</span></div>
+        <div class="vocab-item"><span class="kr-word">위기</span><span class="mm-word">အကျပ်အတည်း</span></div>
+        <div class="vocab-item"><span class="kr-word">무형문화재</span><span class="mm-word">ဒြပ်မဲ့ယဉ်ကျေးမှုအမွေအနှစ်</span></div>
+        <div class="vocab-item"><span class="kr-word">장인</span><span class="mm-word">လက်မှုပညာရှင်</span></div>
+    </div>
+
+    <div class="footer">GXOKER • စနစ်သစ် UBT‌ မေးခွန်းအတန်း</div>
+</div>
+
+</body>
+  </html>
+
